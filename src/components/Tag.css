@@ -1,0 +1,27 @@
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0.25rem;
+}
+
+.tag-genero {
+  background-color: #6366f1;
+  color: white;
+}
+
+.tag-nota {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.tag-default {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+
+
+
